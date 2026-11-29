@@ -27,6 +27,11 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **Helix** - username OSINT that takes Maigret's hits as leads and re-checks every one live
 - **Spotlight** - an OSINT investigation orchestrator for journalists
 - **recon** - an OSINT aggregator that runs Maigret alongside other username tools
+- **Wiwok** - an OSINT tool for username, email and phone investigations
+- **InfoHunter** - an OSINT tool for security and threat intelligence work that runs Maigret for username analysis
+- **OSINTel-Dashboard** - a Flask web interface for running OSINT tools from one place
+- **Vesper** - a fast username OSINT engine in Go that works from Maigret's site database
+- **Exposure-Check-OSINT** - a self-hosted checker of whether your email, username, phone or password is exposed
 
 ## Hosted services
 
@@ -36,7 +41,8 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **WhatsMyName.io** - a username search site
 - **UserSearch** - a username search service
 - **FootprintIQ** - a digital footprint scan that shows what anyone can find about you and gives a cleanup plan
-- **Maigret on Apify** - runs a search in the cloud and hands back JSON or CSV; two separate implementations of it exist
+- **maigret-tool.online** - runs a Maigret username lookup in the browser with nothing to install
+- **Maigret on Apify** - runs a search in the cloud and hands back JSON or CSV; three separate implementations of it exist
 
 ## Mobile apps
 
@@ -54,6 +60,9 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **bugbounty-lab101** - a bug bounty workbench with Maigret in its tool registry
 - **investigators-copilot** - an open-source OSINT and investigation toolkit for Claude Code
 - **CyberMind** - an AI-powered security CLI for Kali Linux
+- **Kali GPT** - an AI assistant for Kali Linux that runs Maigret among its tools
+- **sleuth** - a multi-phase investigation workflow for Claude with Maigret-based username enumeration
+- **Spider** - a multi-agent system that turns Claude Code into an autonomous pentest red team
 
 ## Toolkits and installers
 
@@ -63,6 +72,7 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **cybersec-toolkit** - an installer for hundreds of security tools
 - **setup_hack_env** - an automated installer for a pentesting environment
 - **supercli** - one CLI to reach thousands of command-line tools
+- **Kentra** - a Kubernetes offensive security framework that runs Maigret from its official Docker image
 
 ## Linux distributions and packages
 
@@ -73,6 +83,7 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **Athena OS** - a cybersecurity distribution
 - **Argos** - turns Ubuntu into an OSINT workstation
 - **Pwnbox** - a NixOS pentesting environment
+- **PenNix** - a reproducible NixOS-based pentesting container
 - **nix-security-box**, **RedNix** and **termuxvoid** - package sets for Nix and Termux
 
 ## Courses that teach Maigret
