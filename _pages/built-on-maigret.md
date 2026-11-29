@@ -2,7 +2,7 @@
 layout: page
 title: Services built on Maigret
 permalink: /built-on-maigret/
-description: Open-source tools, hosted services, mobile apps, AI agents and Linux distributions that other people built on top of Maigret, the open-source username search engine.
+description: Open-source tools, hosted services, mobile apps, AI agents, Linux distributions and courses that other people built on top of Maigret, the open-source username search engine.
 nav: false
 noindex: true
 sitemap: false # noindex and a sitemap entry contradict each other
@@ -74,5 +74,13 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **Argos** - turns Ubuntu into an OSINT workstation
 - **Pwnbox** - a NixOS pentesting environment
 - **nix-security-box**, **RedNix** and **termuxvoid** - package sets for Nix and Termux
+
+## Courses that teach Maigret
+
+- **OSINT Username Tools** by The OSINTion - a one-hour course on Holehe, Maigret, Sherlock and WhatsMyName
+- **What Is OSINT: Open Source Intelligence Course Part 1** by StationX - with a bonus lesson on user searches with Maigret
+- **Maigret: Sherlock With a Bigger Rolodex** by OSINT 101 - a beginner module on broader username searches
+- **OSINT: технология боевой разведки** by Codeby Academy - a Russian-language OSINT course
+- **OSINT (киберразведка)** by INSECA - a Russian-language practical OSINT course with Maigret in its toolset
 
 Built something on Maigret? Tell me on Telegram, `@soxoj`, and it goes on this list.
