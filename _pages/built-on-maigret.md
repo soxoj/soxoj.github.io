@@ -2,7 +2,7 @@
 layout: page
 title: Services built on Maigret
 permalink: /built-on-maigret/
-description: Open-source tools, hosted services, AI agents and Linux distributions that other people built on top of Maigret, the open-source username search engine.
+description: Open-source tools, hosted services, mobile apps, AI agents and Linux distributions that other people built on top of Maigret, the open-source username search engine.
 nav: false
 noindex: true
 sitemap: false # noindex and a sitemap entry contradict each other
@@ -22,6 +22,11 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **WhoCord** - Discord OSINT that checks the usernames it finds through Maigret
 - **Trace** - a local investigation platform with Maigret in its tool catalog
 - **Estorides** - aggregates and correlates OSINT sources
+- **SkyFall** - a desktop OSINT investigation toolkit
+- **KNWLDGBox** - a web platform for OSINT and media tools
+- **Helix** - username OSINT that takes Maigret's hits as leads and re-checks every one live
+- **Spotlight** - an OSINT investigation orchestrator for journalists
+- **recon** - an OSINT aggregator that runs Maigret alongside other username tools
 
 ## Hosted services
 
@@ -30,7 +35,12 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **FreeUsername** - a username search site and Android app with its own engine; its site list combines Maigret's database with data from WhatsMyName and Sherlock
 - **WhatsMyName.io** - a username search site
 - **UserSearch** - a username search service
+- **FootprintIQ** - a digital footprint scan that shows what anyone can find about you and gives a cleanup plan
 - **Maigret on Apify** - runs a search in the cloud and hands back JSON or CSV; two separate implementations of it exist
+
+## Mobile apps
+
+- **Maigret: OSINT Username Finder** - an iOS username search app that carries the Maigret name
 
 ## AI agents and integrations
 
@@ -42,6 +52,8 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **CTI Expert** - a cyber threat intelligence skill for Claude Code and Codex
 - **Aether** - an AI agent for OSINT
 - **bugbounty-lab101** - a bug bounty workbench with Maigret in its tool registry
+- **investigators-copilot** - an open-source OSINT and investigation toolkit for Claude Code
+- **CyberMind** - an AI-powered security CLI for Kali Linux
 
 ## Toolkits and installers
 
@@ -49,6 +61,8 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **awesome-osint-arsenal** - installs a hundred-plus OSINT tools with one command
 - **L0p4 Toolkit** - a security toolkit that ships Maigret inside
 - **cybersec-toolkit** - an installer for hundreds of security tools
+- **setup_hack_env** - an automated installer for a pentesting environment
+- **supercli** - one CLI to reach thousands of command-line tools
 
 ## Linux distributions and packages
 
@@ -58,6 +72,7 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **OSINTk.o** - a Kali-based image for OSINT
 - **Athena OS** - a cybersecurity distribution
 - **Argos** - turns Ubuntu into an OSINT workstation
+- **Pwnbox** - a NixOS pentesting environment
 - **nix-security-box**, **RedNix** and **termuxvoid** - package sets for Nix and Termux
 
 Built something on Maigret? Tell me on Telegram, `@soxoj`, and it goes on this list.
