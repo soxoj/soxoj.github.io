@@ -60,8 +60,4 @@ Maigret is MIT-licensed, so anyone can wrap it into whatever they need. Here is 
 - **Argos** - turns Ubuntu into an OSINT workstation
 - **nix-security-box**, **RedNix** and **termuxvoid** - package sets for Nix and Termux
 
-## Or run your own
-
-The web interface ships inside the `soxoj/maigret:web` Docker image and comes up as a hosted app in one click.
-
 Built something on Maigret? Tell me on Telegram, `@soxoj`, and it goes on this list.
